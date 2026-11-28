@@ -1,7 +1,10 @@
 // "Saturday 28 November 2026, on one page" — a news-image-daily entry.
 //
 // entry.png beside this file was drawn by render.py from reports first
-// published on 27-28 November 2026. This program is the runnable entry: it
+// published on 27-28 November 2026: one lead story (the US Navy stopping a
+// ship that tried to run its blockade of Iran's ports), two more Gulf stories,
+// a world map, and regional briefs from Europe, Asia-Pacific, Africa and the
+// Americas. This program is the runnable entry: it
 // proves the PNG is whole and inside the gate's limits, then writes exactly
 // those bytes to /output/entry.png. Nothing is redrawn, so both grading runs
 // write the same bytes.
